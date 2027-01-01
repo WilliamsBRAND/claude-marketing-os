@@ -1,0 +1,67 @@
+{
+  "research": [
+    "customer-research",
+    "competitor-profiling",
+    "competitors",
+    "reverse-engineer-marketing"
+  ],
+  "product-marketing": [
+    "product-marketing",
+    "launch",
+    "pricing",
+    "sales-enablement",
+    "offers",
+    "marketing-plan"
+  ],
+  "content": [
+    "content-strategy",
+    "copywriting",
+    "copy-editing",
+    "seo-audit",
+    "ai-seo",
+    "social",
+    "video",
+    "image",
+    "programmatic-seo",
+    "schema",
+    "link-building",
+    "site-architecture",
+    "public-relations",
+    "community-marketing"
+  ],
+  "demand-generation": [
+    "prospecting",
+    "cold-email",
+    "ads",
+    "ad-creative",
+    "lead-magnets",
+    "events",
+    "influencer-marketing",
+    "co-marketing",
+    "directory-submissions"
+  ],
+  "growth": [
+    "cro",
+    "ab-testing",
+    "onboarding",
+    "signup",
+    "churn-prevention",
+    "emails",
+    "referrals",
+    "paywalls",
+    "popups",
+    "free-tools",
+    "marketing-loops",
+    "aso",
+    "sms",
+    "marketing-psychology",
+    "marketing-ideas"
+  ],
+  "marketing-operations": [
+    "analytics",
+    "attribution",
+    "conversion-tracking",
+    "revops",
+    "marketing-council"
+  ]
+}
