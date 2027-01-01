@@ -25,3 +25,7 @@ Review upstream scripts before execution. Do not grant write access to marketing
 - [marketing-operations](teams/marketing-operations.md): 5 upstream skill directories
 
 See [attributions](ATTRIBUTIONS.md). The team role files are integration wrappers, not claims of upstream authorship.
+
+## Extended skill library
+
+The importer also retrieves Alireza Rezvani's marketing skill directories and LinkedIn/landing-page agents. See [extended coverage](teams/extended-coverage.md). These are supplementary upstream assets; duplicate capabilities are retained under distinct directory names pending review.

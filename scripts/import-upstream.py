@@ -14,6 +14,15 @@ with tempfile.TemporaryDirectory() as temp:
                 shutil.copytree(src/'skills'/name,root/'skills'/name,dirs_exist_ok=True)
             for name in ['tools','scripts']:
                 if (src/name).is_dir(): shutil.copytree(src/name,root/name,dirs_exist_ok=True)
+        elif 'alirezarezvani' in repo:
+            for p in (src/'marketing-skill'/'skills').iterdir():
+                if (p/'SKILL.md').is_file():
+                    shutil.copytree(p,root/'skills'/('rezvani-'+p.name),dirs_exist_ok=True)
+            for p in (src/'marketing').glob('*/skills/*'):
+                if (p/'SKILL.md').is_file():
+                    shutil.copytree(p,root/'skills'/('rezvani-'+p.name),dirs_exist_ok=True)
+            for p in (src/'marketing').glob('*/agents/*.md'):
+                shutil.copy2(p,root/'agents'/('rezvani-'+p.name))
         else:
             for p in (src/'marketing').glob('*.md'):
                 shutil.copy2(p,root/'agents'/p.name)
